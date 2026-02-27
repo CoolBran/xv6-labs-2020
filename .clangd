@@ -1,0 +1,17 @@
+CompileFlags:
+  Add:
+    - -I.
+    - -Ikernel
+    - -Iuser
+    - -std=gnu11
+    - -D__riscv
+    - -D__riscv_xlen=64
+    - -ffreestanding
+    - -fno-builtin
+    - -fno-common
+    - -fno-omit-frame-pointer
+    - -ggdb
+    - -Wno-incompatible-pointer-types
+    - -Wno-int-conversion
+    - -Wno-gnu-variable-sized-type-not-at-end
+  Compiler: g++
